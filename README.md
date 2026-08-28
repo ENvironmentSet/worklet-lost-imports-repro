@@ -22,12 +22,3 @@ npm run dev
 Open the development URL in a Lynx host, then tap **Tap to call runOnBackground**.
 
 On an affected build, the device console reports `ReferenceError: runOnBackground is not defined` and **Background calls** remains `0`. A healthy build increments the counter.
-
-## Validate the fixture
-
-```bash
-npm run typecheck
-npm run build
-```
-
-The fixture pins ReactLynx `0.125.0`, the React Rsbuild plugin `0.19.1`, and Rspeedy `0.16.5`.

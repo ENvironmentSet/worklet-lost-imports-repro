@@ -1,0 +1,19 @@
+# Local
+.DS_Store
+*.local
+*.log*
+.agents/
+AGENTS.md
+skills-lock.json
+
+# Dist
+node_modules
+dist/
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# TypeScript
+*.tsbuildinfo

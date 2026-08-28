@@ -1,14 +1,4 @@
-This ReactLynx app reproduces a main-thread worklet losing its `runOnBackground` module import when the app is rendered inside `<background-only>`.
-
-The application has two small source files: [`src/index.tsx`](./src/index.tsx) mounts the fixture and [`src/Repro.tsx`](./src/Repro.tsx) contains only:
-
-- a background-only state update;
-- a `'main thread'` tap callback that calls the imported `runOnBackground` bridge;
-- a counter that increments only when that bridge succeeds.
-
-The separate `Repro` module is intentional: moving the component into the entry makes the bridge inline into the worklet and does not reproduce this issue.
-
-There is no `globalThis.runOnBackground` workaround in this repository.
+This ReactLynx app reproduces a main-thread event handler losing its `runOnBackground` reference when the component is rendered only inside `<background-only>`.
 
 ## Reproduce
 

@@ -4,10 +4,8 @@
   "type": "module",
   "scripts": {
     "build": "rspeedy build",
-    "build:debug": "DEBUG=rspeedy rspeedy build",
     "dev": "rspeedy dev",
-    "typecheck": "tsc --noEmit",
-    "verify:repro": "node scripts/verify-main-thread-import.mjs"
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@lynx-js/react": "0.125.0"

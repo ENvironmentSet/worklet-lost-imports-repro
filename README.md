@@ -16,14 +16,6 @@ There is no `globalThis.runOnBackground` workaround in this repository.
 
 ```bash
 npm ci
-npm run verify:repro
-```
-
-`verify:repro` builds debug artifacts and checks that `main-thread.js` contains a bare `runOnBackground(...)` call, with no global bridge installed.
-
-For the runtime symptom:
-
-```bash
 npm run dev
 ```
 

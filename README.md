@@ -1,5 +1,3 @@
-# ReactLynx: `<background-only>` loses `runOnBackground` in main-thread worklets
-
 This ReactLynx app reproduces a main-thread worklet losing its `runOnBackground` module import when the app is rendered inside `<background-only>`.
 
 The application has two small source files: [`src/index.tsx`](./src/index.tsx) mounts the fixture and [`src/Repro.tsx`](./src/Repro.tsx) contains only:
